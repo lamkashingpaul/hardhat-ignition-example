@@ -1,8 +1,8 @@
 import { configVariable, defineConfig } from "hardhat/config";
-import hardhatIgnitionViemPlugin from "@nomicfoundation/hardhat-ignition-viem";
+import HardhatIgnitionEthersPlugin from "@nomicfoundation/hardhat-ignition-ethers";
 
 export default defineConfig({
-  plugins: [hardhatIgnitionViemPlugin],
+  plugins: [HardhatIgnitionEthersPlugin],
   solidity: {
     profiles: {
       default: {
